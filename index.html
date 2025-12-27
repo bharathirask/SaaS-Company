@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SaaS Landing</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,sans-serif}
+body{background:#f8fafc;color:#0f172a}
+a{text-decoration:none;color:inherit}
+
+header{background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.nav{max-width:1100px;margin:auto;padding:20px;display:flex;justify-content:space-between}
+.logo{font-weight:700;color:#4f46e5}
+nav a{margin-left:20px;color:#64748b}
+
+.hero{background:linear-gradient(135deg,#4f46e5,#06b6d4);color:#fff;padding:80px 20px}
+.hero-box{max-width:1100px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:2.5rem;margin-bottom:15px}
+.hero p{margin-bottom:25px}
+.btn{padding:12px 24px;background:#fff;color:#4f46e5;border-radius:8px;font-weight:600}
+.hero img{width:100%;border-radius:14px}
+
+.section{padding:70px 20px}
+.title{text-align:center;margin-bottom:50px}
+.title h2{font-size:2rem;margin-bottom:10px}
+.title p{color:#64748b}
+
+.features{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.card{background:#fff;padding:25px;border-radius:14px;box-shadow:0 10px 25px rgba(0,0,0,.05)}
+.card h3{margin-bottom:10px}
+.card p{color:#64748b;font-size:.95rem}
+
+.pricing{background:#f1f5f9}
+.prices{max-width:900px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.price-card{background:#fff;padding:30px;border-radius:14px;text-align:center}
+.price{font-size:2rem;color:#4f46e5;margin:15px 0}
+.price-card ul{list-style:none;color:#64748b}
+.price-card li{margin:8px 0}
+
+.cta{background:linear-gradient(135deg,#06b6d4,#4f46e5);color:#fff;text-align:center;padding:70px 20px}
+
+footer{background:#020617;color:#cbd5f5;padding:30px;text-align:center}
+
+@media(max-width:900px){
+.hero-box,.features,.prices{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">SaaSify</div>
+    <nav>
+      <a href="#">Features</a>
+      <a href="#">Pricing</a>
+      <a href="#">Login</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-box">
+    <div>
+      <h1>Grow Your Business Faster</h1>
+      <p>Modern SaaS platform to manage analytics, automation, and growth.</p>
+      <a class="btn" href="#">Get Started</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1556155092-8707de31f9c4" alt="dashboard">
+  </div>
+</section>
+
+<section class="section">
+  <div class="title">
+    <h2>Features</h2>
+    <p>Everything you need in one platform</p>
+  </div>
+  <div class="features">
+    <div class="card"><h3>Analytics</h3><p>Real‑time insights to track growth.</p></div>
+    <div class="card"><h3>Automation</h3><p>Automate workflows easily.</p></div>
+    <div class="card"><h3>Security</h3><p>Enterprise‑grade cloud security.</p></div>
+  </div>
+</section>
+
+<section class="section pricing">
+  <div class="title">
+    <h2>Pricing</h2>
+    <p>Simple plans for everyone</p>
+  </div>
+  <div class="prices">
+    <div class="price-card"><h3>Basic</h3><div class="price">$19</div><ul><li>5 Projects</li><li>Email Support</li></ul></div>
+    <div class="price-card"><h3>Pro</h3><div class="price">$49</div><ul><li>Unlimited Projects</li><li>Priority Support</li></ul></div>
+    <div class="price-card"><h3>Enterprise</h3><div class="price">$99</div><ul><li>Custom Setup</li><li>24/7 Support</li></ul></div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Start Your Free Trial</h2>
+  <p>No credit card required</p><br>
+  <a class="btn" href="#">Start Now</a>
+</section>
+
+<footer>
+  <p>© 2025 SaaSify. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
